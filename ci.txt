@@ -1,0 +1,2 @@
+after completing streamlit code
+run: streamlit run app.py
